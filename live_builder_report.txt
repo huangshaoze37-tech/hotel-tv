@@ -1,15 +1,15 @@
 智能直播源聚合报告（云端自动更新）
-时间：2026/12/3 21:38:09
+时间：2026/12/4 11:07:31
 ========================================
 [拉取] iptv-org中文 | 226 频道 | https://iptv-org.github.io/iptv/languages/zho.m3u
-[拉取] 海外中文大包 | 342 频道 | https://m3u.ibert.me/o_s_cn.m3u
+[拉取] 海外中文大包 | 343 频道 | https://m3u.ibert.me/o_s_cn.m3u
 [拉取] 香港台 | 18 频道 | https://iptv-org.github.io/iptv/countries/hk.m3u
 [拉取] 大陆台 | 152 频道 | https://iptv-org.github.io/iptv/countries/cn.m3u
 [拉取] 大陆补充 | 103 频道 | https://m3u.ibert.me/cn_c.m3u
 [拉取失败] 香港专源iill | fetch failed
-[解析] 上游条目 841 条 → 剔除 IPv6 28 条、黑名单域名 0 条、.ctv推广流 75 条、关键词 0 条 → 合并为 506 个频道名
-[探测] 可用频道 420 个（其中云端探测超时/待定 324 个，香港强制保留 4 个），失效频道 86 个，耗时 85.3s
-[失效示例] CCTV-16 HD (1080p)、CCTV-1 HD (1080p)、CCTV-4K HD (1080p)、Berita RTM (1080p)、Beijing Satellite TV HD (1080p)、CCTV-13 HD (1080p)、Celestial Movies (576i)、Dragon TV International、Fujian Comprehensive Channel、Chuxiong News Channel [Not 24/7]、Chuzhou Science & Education Channel (400p)、CreaTV Channel 15 (720p)、CTS News [Geo-blocked]、CND Film Middle School Channel、DaAi 2 (720p)、DaAi 1 (720p)、Discovery Channel Southeast Asia (720p)、EBC Financial News (1080p) [Not 24/7]、Dongguan Comprehensive News Channel、EBC News (1080p) [Not 24/7] 等86 个
-[输出] 已生成 /home/runner/work/hotel-tv/hotel-tv/live_all.m3u（420 个可用频道）
+[解析] 上游条目 842 条 → 剔除 IPv6 28 条、黑名单域名 0 条、.ctv推广流 75 条、关键词 0 条 → 合并为 506 个频道名
+[探测] 可用频道 371 个（其中云端探测超时/待定 232 个，香港强制保留 6 个），失效频道 135 个，耗时 71.3s
+[失效示例] CCTV-1 HD (1080p)、CCTV-16 HD (1080p)、CCTV-4K HD (1080p)、Beijing Satellite TV HD (1080p)、Berita RTM (1080p)、CCTV-13 HD (1080p)、Dragon TV International、Chuzhou News Channel (1080p)、Chuzhou Public Channel (400p)、Chuzhou Science & Education Channel (400p)、Celestial Movies (576i)、Chuxiong News Channel [Not 24/7]、CreaTV Channel 15 (720p)、CTS News [Geo-blocked]、DaAi 2 (720p)、CND Film Middle School Channel、DaAi 1 (720p)、EBC Financial News (1080p) [Not 24/7]、FTV (Taiwan) (720p) [Not 24/7]、EBC News (1080p) [Not 24/7] 等135 个
+[输出] 已生成 /home/runner/work/hotel-tv/hotel-tv/live_all.m3u（371 个可用频道）
 ========================================
-汇总：聚合 420 个可用频道（原 841 条），耗时 85.3s
+汇总：聚合 371 个可用频道（原 842 条），耗时 71.3s
