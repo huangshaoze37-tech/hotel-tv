@@ -1,15 +1,15 @@
 智能直播源聚合报告（云端自动更新）
-时间：2026/12/5 03:41:50
+时间：2026/12/6 03:20:50
 ========================================
 [拉取] iptv-org中文 | 226 频道 | https://iptv-org.github.io/iptv/languages/zho.m3u
-[拉取] 海外中文大包 | 343 频道 | https://m3u.ibert.me/o_s_cn.m3u
+[拉取] 海外中文大包 | 344 频道 | https://m3u.ibert.me/o_s_cn.m3u
 [拉取] 香港台 | 18 频道 | https://iptv-org.github.io/iptv/countries/hk.m3u
-[拉取] 大陆台 | 152 频道 | https://iptv-org.github.io/iptv/countries/cn.m3u
+[拉取] 大陆台 | 153 频道 | https://iptv-org.github.io/iptv/countries/cn.m3u
 [拉取] 大陆补充 | 103 频道 | https://m3u.ibert.me/cn_c.m3u
 [拉取失败] 香港专源iill | fetch failed
-[解析] 上游条目 842 条 → 剔除 IPv6 28 条、黑名单域名 0 条、.ctv推广流 75 条、关键词 0 条 → 合并为 506 个频道名
-[探测] 可用频道 402 个（其中云端探测超时/待定 301 个，香港强制保留 4 个），失效频道 104 个，耗时 84.5s
-[失效示例] CCTV-1 HD (1080p)、CCTV-16 HD (1080p)、CCTV-4K HD (1080p)、Berita RTM (1080p)、Beijing Satellite TV HD (1080p)、Celestial Movies (576i)、CCTV-13 HD (1080p)、CTS News [Geo-blocked]、DaAi 1 (720p)、DaAi 2 (720p)、EBC Financial News (1080p) [Not 24/7]、Dongguan Comprehensive News Channel、Dragon TV International、FTV (Taiwan) (720p) [Not 24/7]、EBC News (1080p) [Not 24/7]、FTV Taiwan (720p) [Not 24/7]、FTV One (720p) [Not 24/7]、God Stands Kids Club TV Chinese、God Stands TV Chinese、Hong Kong International Business Channel (1080p) [Geo-blocked] 等104 个
-[输出] 已生成 /home/runner/work/hotel-tv/hotel-tv/live_all.m3u（402 个可用频道）
+[解析] 上游条目 844 条 → 剔除 IPv6 28 条、黑名单域名 0 条、.ctv推广流 75 条、关键词 0 条 → 合并为 507 个频道名
+[探测] 可用频道 383 个（其中云端探测超时/待定 245 个，香港强制保留 6 个），失效频道 124 个，耗时 71.7s
+[失效示例] CCTV-1 HD (1080p)、CCTV-16 HD (1080p)、Beijing Satellite TV HD (1080p)、Berita RTM (1080p)、CCTV-13 HD (1080p)、Celestial Movies (576i)、Chuxiong News Channel [Not 24/7]、Chuzhou News Channel (1080p)、Chuzhou Public Channel (400p)、Chuzhou Science & Education Channel (400p)、CreaTV Channel 15 (720p)、CTS News [Geo-blocked]、DaAi 1 (720p)、DaAi 2 (720p)、Discovery Channel Southeast Asia (720p)、FTV One (720p) [Not 24/7]、FTV Taiwan (720p) [Not 24/7]、God Stands Kids Club TV Chinese、God Stands TV Chinese、Hong Kong International Business Channel (1080p) [Geo-blocked] 等124 个
+[输出] 已生成 /home/runner/work/hotel-tv/hotel-tv/live_all.m3u（383 个可用频道）
 ========================================
-汇总：聚合 402 个可用频道（原 842 条），耗时 84.5s
+汇总：聚合 383 个可用频道（原 844 条），耗时 71.7s
