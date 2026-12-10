@@ -1,5 +1,5 @@
 智能直播源聚合报告（云端自动更新）
-时间：2026/12/9 06:52:10
+时间：2026/12/10 10:32:15
 ========================================
 [拉取] iptv-org中文 | 231 频道 | https://iptv-org.github.io/iptv/languages/zho.m3u
 [拉取] 海外中文大包 | 349 频道 | https://m3u.ibert.me/o_s_cn.m3u
@@ -8,8 +8,8 @@
 [拉取] 大陆补充 | 103 频道 | https://m3u.ibert.me/cn_c.m3u
 [拉取失败] 香港专源iill | fetch failed
 [解析] 上游条目 859 条 → 剔除 IPv6 28 条、黑名单域名 0 条、.ctv推广流 75 条、关键词 0 条 → 合并为 512 个频道名
-[探测] 可用频道 423 个（其中云端探测超时/待定 319 个，香港强制保留 7 个），失效频道 89 个，耗时 86.8s
-[失效示例] CCTV-1 HD (1080p)、CCTV-16 HD (1080p)、CCTV-4K HD (1080p)、Beijing Satellite TV HD (1080p)、Berita RTM (1080p)、Celestial Movies (576i)、CCTV-13 HD (1080p)、Dragon TV International、Chuxiong News Channel [Not 24/7]、Chuzhou Science & Education Channel (400p)、CreaTV Channel 15 (720p)、CTS News [Geo-blocked]、DaAi 2 (720p)、DaAi 1 (720p)、Discovery Channel Southeast Asia (720p)、EBC Financial News (1080p) [Not 24/7]、EBC News (1080p) [Not 24/7]、FTV (Taiwan) (720p) [Not 24/7]、FTV One (720p) [Not 24/7]、FTV Taiwan (720p) [Not 24/7] 等89 个
-[输出] 已生成 /home/runner/work/hotel-tv/hotel-tv/live_all.m3u（423 个可用频道）
+[探测] 可用频道 462 个（其中云端探测超时/待定 380 个，香港强制保留 4 个），失效频道 50 个，耗时 91.2s
+[失效示例] CCTV-1 HD (1080p)、CCTV-6 HD (1080p)、CCTV-16 HD (1080p)、CCTV-4K HD (1080p)、Berita RTM (1080p)、Beijing Satellite TV HD (1080p)、Celestial Movies (576i)、CCTV-13 HD (1080p)、Dragon TV International、Chuzhou News Channel (1080p)、Chuzhou Public Channel (400p)、Chuzhou Science & Education Channel (400p)、Chuxiong News Channel [Not 24/7]、CreaTV Channel 15 (720p)、CTS News [Geo-blocked]、DaAi 1 (720p)、DaAi 2 (720p)、Discovery Channel Southeast Asia (720p)、EBC News (1080p) [Not 24/7]、EBC Financial News (1080p) [Not 24/7] 等50 个
+[输出] 已生成 /home/runner/work/hotel-tv/hotel-tv/live_all.m3u（462 个可用频道）
 ========================================
-汇总：聚合 423 个可用频道（原 859 条），耗时 86.8s
+汇总：聚合 462 个可用频道（原 859 条），耗时 91.2s
