@@ -1,5 +1,5 @@
 智能直播源聚合报告（云端自动更新）
-时间：2026/12/29 04:16:46
+时间：2026/12/30 02:50:31
 ========================================
 [拉取] iptv-org中文 | 244 频道 | https://iptv-org.github.io/iptv/languages/zho.m3u
 [拉取] 海外中文大包 | 349 频道 | https://m3u.ibert.me/o_s_cn.m3u
@@ -8,8 +8,8 @@
 [拉取] 大陆补充 | 103 频道 | https://m3u.ibert.me/cn_c.m3u
 [拉取失败] 香港专源iill | fetch failed
 [解析] 上游条目 880 条 → 剔除 IPv6 28 条、黑名单域名 0 条、.ctv推广流 75 条、关键词 0 条 → 合并为 529 个频道名
-[探测] 可用频道 412 个（其中云端探测超时/待定 309 个，香港强制保留 7 个），失效频道 117 个，耗时 85.3s
-[失效示例] CCTV-1 HD (1080p)、CCTV-16 HD (1080p)、CCTV-4K HD (1080p)、CETV-3、Celestial Classic Movies、CTi Entertainment、Beijing Satellite TV HD (1080p)、Berita RTM (1080p)、CCTV-13 HD (1080p)、EBC Movie、Celestial Movies (576i)、EBC Variety、Changsha News Channel、Chuxiong News Channel [Not 24/7]、Fujian Comprehensive Channel、Hakka TV [Not 24/7]、CTS News [Geo-blocked]、DaAi 2 (720p)、Guangdong Satellite TV [Not 24/7]、God Stands TV Chinese 等117 个
-[输出] 已生成 /home/runner/work/hotel-tv/hotel-tv/live_all.m3u（412 个可用频道）
+[探测] 可用频道 417 个（其中云端探测超时/待定 314 个，香港强制保留 6 个），失效频道 112 个，耗时 82.7s
+[失效示例] CCTV-1 HD (1080p)、CCTV-16 HD (1080p)、CCTV-4K HD (1080p)、Ando TV (1080p)、CETV-3、Beijing Satellite TV HD (2160p)、Celestial Classic Movies、CTi Entertainment、Berita RTM (1080p)、CCTV-13 HD (1080p)、Celestial Movies (576i)、EBC Movie、EBC Variety、Changsha News Channel、Chuxiong News Channel [Not 24/7]、Fujian Comprehensive Channel、Chuzhou News Channel (1080p)、Chuzhou Public Channel (400p)、Chuzhou Science & Education Channel (400p)、CreaTV Channel 15 (720p) 等112 个
+[输出] 已生成 /home/runner/work/hotel-tv/hotel-tv/live_all.m3u（417 个可用频道）
 ========================================
-汇总：聚合 412 个可用频道（原 880 条），耗时 85.3s
+汇总：聚合 417 个可用频道（原 880 条），耗时 82.7s
